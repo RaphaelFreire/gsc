@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grupo Spot Clean - Limpeza e Impermeabilização de Estofados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+      .hero-bg {
+        background: linear-gradient(
+            rgba(59, 130, 246, 0.8),
+            rgba(59, 130, 246, 0.8)
+          ),
+          url("");
+        background-size: cover;
+        background-position: center;
+      }
+
+      .timeline-item:not(:last-child):after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: -20px;
+        transform: translateX(-50%);
+        width: 2px;
+        height: 20px;
+        /* background-color: #3b82f6; */
+      }
+
+      .before-after-container {
+        position: relative;
+        overflow: hidden;
+        height: 400px;
+      }
+
+      .before-after-slider {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+      }
+
+      .before-after-image {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .before-after-handle {
+        position: absolute;
+        width: 4px;
+        height: 100%;
+        background: white;
+        left: 50%;
+        transform: translateX(-50%);
+        cursor: ew-resize;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+      }
+
+      .before-after-handle:after {
+        content: "";
+        position: absolute;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: white;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+
+  <body class="font-sans">
+    <!-- Header -->
+    <header class="fixed w-full bg-white shadow-md z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <div class="flex items-center">
+          <img src="img/logo.jpg" alt="Grupo Spot Clean" class="h-24" />
+        </div>
+        <nav class="hidden md:block">
+          <ul class="flex space-x-8">
+            <li>
+              <a
+                href="#home"
+                class="text-blue-600 hover:text-blue-800 font-medium"
+                >Início</a
+              >
+            </li>
+            <li>
+              <a
+                href="#beneficios"
+                class="text-gray-700 hover:text-blue-600 font-medium"
+                >Benefícios</a
+              >
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                class="text-gray-700 hover:text-blue-600 font-medium"
+                >Serviços</a
+              >
+            </li>
+            <li>
+              <a
+                href="#processo"
+                class="text-gray-700 hover:text-blue-600 font-medium"
+                >Processo</a
+              >
+            </li>
+            <li>
+              <a
+                href="#depoimentos"
+                class="text-gray-700 hover:text-blue-600 font-medium"
+                >Depoimentos</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contato"
+                class="text-gray-700 hover:text-blue-600 font-medium"
+                >Contato</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <a
+          href="https://wa.me/5551984391567"
+          class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full font-medium flex items-center"
+        >
+          <i data-feather="message-circle" class="mr-2"></i> WhatsApp
+        </a>
+        <button class="md:hidden" id="mobile-menu-button">
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white w-full px-4 py-2 shadow-lg"
+      >
+        <ul class="space-y-2">
+          <li><a href="#home" class="block py-2 text-blue-600">Início</a></li>
+          <li>
+            <a href="#beneficios" class="block py-2 text-gray-700"
+              >Benefícios</a
+            >
+          </li>
+          <li>
+            <a href="#servicos" class="block py-2 text-gray-700">Serviços</a>
+          </li>
+          <li>
+            <a href="#processo" class="block py-2 text-gray-700">Processo</a>
+          </li>
+          <li>
+            <a href="#depoimentos" class="block py-2 text-gray-700"
+              >Depoimentos</a
+            >
+          </li>
+          <li>
+            <a href="#contato" class="block py-2 text-gray-700">Contato</a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white pt-32 pb-20 md:pt-40 md:pb-28">
+      <div
+        class="container mx-auto px-4 flex flex-col md:flex-row items-center overflow-hidden"
+      >
+        <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+          <h1 class="text-4xl md:text-5xl font-bold mb-4">
+            Transforme Seus Estofados em Investimentos Duradouros
+          </h1>
+          <p class="text-xl mb-8">
+            Especialistas em Limpeza e Impermeabilização desde 2013 - Atendemos
+            Porto Alegre, Região Metropolitana e Litoral
+          </p>
+          <a
+            href="#contato"
+            class="bg-white text-blue-600 hover:bg-blue-50 px-8 py-3 rounded-full font-bold text-lg inline-block"
+            >Solicitar Orçamento Grátis</a
+          >
+        </div>
+        <div class="md:w-1/2 hidden md:block">
+          <div
+            class="before-after-container rounded-lg overflow-hidden shadow-2xl"
+          >
+            <div class="before-after-slider">
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/800x600/1');
+                "
+              ></div>
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/800x600/2');
+                  width: 50%;
+                "
+              ></div>
+              <div class="before-after-handle"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl font-bold text-center mb-12 text-blue-600"
+          data-aos="fade-up"
+        >
+          Por Que Escolher o Grupo Spot Clean?
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="award" class="text-blue-600 w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">
+              Mais de 10 anos de experiência
+            </h3>
+            <p class="text-gray-600">
+              Atuando desde 2013 com excelência e qualidade comprovada em todos
+              os nossos serviços.
+            </p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="home" class="text-blue-600 w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Atendimento em domicílio</h3>
+            <p class="text-gray-600">
+              Cobertura em toda região metropolitana de Porto Alegre e Litoral
+              Norte.
+            </p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="shield" class="text-blue-600 w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Produtos profissionais</h3>
+            <p class="text-gray-600">
+              Utilizamos produtos antiácaro, antimofo e bactericida para
+              garantir a saúde da sua família.
+            </p>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="lock" class="text-blue-600 w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Proteção duradoura</h3>
+            <p class="text-gray-600">
+              Impermeabilização profissional que prolonga a vida útil dos seus
+              estofados.
+            </p>
+          </div>
+          <!-- Card 5 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="500"
+          >
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="users" class="text-blue-600 w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Gestão de condomínio</h3>
+            <p class="text-gray-600">
+              Diferencial único com serviços especializados para condomínios
+              residenciais e comerciais.
+            </p>
+          </div>
+          <!-- Card 6 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="600"
+          >
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="clock" class="text-blue-600 w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Atendimento rápido</h3>
+            <p class="text-gray-600">
+              Agendamento flexível e execução profissional no tempo combinado.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-16">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl font-bold text-center mb-12 text-blue-600"
+          data-aos="fade-up"
+        >
+          Nossos Serviços Especializados
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Serviço 1 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-2"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div
+              class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="droplet" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">
+              Limpeza e Higienização de Estofados
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Remoção profunda de sujeira, ácaros e bactérias com produtos
+              profissionais.
+            </p>
+          </div>
+          <!-- Serviço 2 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-2"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div
+              class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="shield" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">
+              Impermeabilização Profissional
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Proteção contra líquidos e manchas, prolongando a vida útil dos
+              seus móveis.
+            </p>
+          </div>
+          <!-- Serviço 3 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-2"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div
+              class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="lock" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Gestão de Condomínio</h3>
+            <p class="text-gray-600 mb-4">
+              Serviços especializados para áreas comuns de condomínios
+              residenciais e comerciais.
+            </p>
+          </div>
+          <!-- Serviço 4 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-2"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div
+              class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="key" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Portaria e Zeladoria</h3>
+            <p class="text-gray-600 mb-4">
+              Profissionais qualificados para atender as necessidades do seu
+              condomínio.
+            </p>
+          </div>
+          <!-- Serviço 5 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-2"
+            data-aos="fade-up"
+            data-aos-delay="500"
+          >
+            <div
+              class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="home" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Limpeza Geral</h3>
+            <p class="text-gray-600 mb-4">
+              Serviços completos de limpeza para residências, escritórios e
+              estabelecimentos comerciais.
+            </p>
+          </div>
+          <!-- Serviço 6 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-transform hover:-translate-y-2"
+            data-aos="fade-up"
+            data-aos-delay="600"
+          >
+            <div
+              class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center mb-4"
+            >
+              <i data-feather="calendar" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Manutenção Preventiva</h3>
+            <p class="text-gray-600 mb-4">
+              Programas de manutenção periódica para garantir a conservação dos
+              seus estofados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processo de Trabalho -->
+    <section id="processo" class="py-16 bg-blue-50">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl font-bold text-center mb-12 text-blue-600"
+          data-aos="fade-up"
+        >
+          Nosso Processo de Trabalho
+        </h2>
+        <div class="relative">
+          <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+            <!-- Etapa 1 -->
+            <div
+              class="relative timeline-item text-center"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div
+                class="bg-white p-6 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 shadow-md"
+              >
+                <i data-feather="phone" class="text-blue-600 w-10 h-10"></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">1. Contato</h3>
+              <p class="text-gray-600">
+                Você entra em contato e agendamos uma avaliação gratuita.
+              </p>
+            </div>
+            <!-- Etapa 2 -->
+            <div
+              class="relative timeline-item text-center"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div
+                class="bg-white p-6 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 shadow-md"
+              >
+                <i data-feather="clipboard" class="text-blue-600 w-10 h-10"></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">2. Avaliação</h3>
+              <p class="text-gray-600">
+                Nossa equipe avalia o estado dos seus estofados.
+              </p>
+            </div>
+            <!-- Etapa 3 -->
+            <div
+              class="relative timeline-item text-center"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div
+                class="bg-white p-6 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 shadow-md"
+              >
+                <i
+                  data-feather="dollar-sign"
+                  class="text-blue-600 w-10 h-10"
+                ></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">3. Orçamento</h3>
+              <p class="text-gray-600">
+                Enviaremos um orçamento personalizado sem compromisso.
+              </p>
+            </div>
+            <!-- Etapa 4 -->
+            <div
+              class="relative timeline-item text-center"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <div
+                class="bg-white p-6 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 shadow-md"
+              >
+                <i data-feather="calendar" class="text-blue-600 w-10 h-10"></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">4. Agendamento</h3>
+              <p class="text-gray-600">
+                Marcamos a data mais conveniente para você.
+              </p>
+            </div>
+            <!-- Etapa 5 -->
+            <div
+              class="relative text-center"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              <div
+                class="bg-white p-6 rounded-full w-24 h-24 flex items-center justify-center mx-auto mb-4 shadow-md"
+              >
+                <i
+                  data-feather="check-circle"
+                  class="text-blue-600 w-10 h-10"
+                ></i>
+              </div>
+              <h3 class="text-xl font-bold mb-2">5. Execução</h3>
+              <p class="text-gray-600">
+                Nossa equipe realiza o serviço com excelência e garantia.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Antes e Depois -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl font-bold text-center mb-12 text-blue-600"
+          data-aos="fade-up"
+        >
+          Resultados que Falam por Si
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Foto 1 -->
+          <div
+            class="before-after-container rounded-lg overflow-hidden shadow-lg"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="before-after-slider">
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/600x400/3');
+                "
+              ></div>
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/600x400/4');
+                  width: 50%;
+                "
+              ></div>
+              <div class="before-after-handle"></div>
+            </div>
+          </div>
+          <!-- Foto 2 -->
+          <div
+            class="before-after-container rounded-lg overflow-hidden shadow-lg"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="before-after-slider">
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/600x400/5');
+                "
+              ></div>
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/600x400/6');
+                  width: 50%;
+                "
+              ></div>
+              <div class="before-after-handle"></div>
+            </div>
+          </div>
+          <!-- Foto 3 -->
+          <div
+            class="before-after-container rounded-lg overflow-hidden shadow-lg"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="before-after-slider">
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/600x400/7');
+                "
+              ></div>
+              <div
+                class="before-after-image"
+                style="
+                  background-image: url('http://static.photos/indoor/600x400/8');
+                  width: 50%;
+                "
+              ></div>
+              <div class="before-after-handle"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Área de Atuação -->
+    <section class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl font-bold text-center mb-12 text-blue-600"
+          data-aos="fade-up"
+        >
+          Onde Atendemos
+        </h2>
+        <div class="flex flex-col md:flex-row items-center overflow-hidden">
+          <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+            <h3 class="text-2xl font-bold mb-4">
+              Porto Alegre, Região Metropolitana e Litoral Norte
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Atendemos em toda a região metropolitana de Porto Alegre,
+              incluindo cidades como:
+            </p>
+            <ul class="grid grid-cols-2 gap-2">
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                Canoas
+              </li>
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                Gravataí
+              </li>
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                Viamão
+              </li>
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                Novo Hamburgo
+              </li>
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                São Leopoldo
+              </li>
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                Cachoeirinha
+              </li>
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                Guaíba
+              </li>
+              <li class="flex items-center">
+                <i
+                  data-feather="map-pin"
+                  class="text-blue-600 mr-2 w-4 h-4"
+                ></i>
+                Capão da Canoa
+              </li>
+            </ul>
+          </div>
+          <div class="md:w-1/2" data-aos="fade-left">
+            <img
+              src="img/img01.webp"
+              alt="Mapa de Atuação"
+              class="rounded-lg shadow-lg w-full"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-16">
+      <div class="container mx-auto px-4">
+        <h2
+          class="text-3xl font-bold text-center mb-12 text-blue-600"
+          data-aos="fade-up"
+        >
+          O Que Nossos Clientes Dizem
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Depoimento 1 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="flex items-center mb-4">
+              <img
+                src="http://static.photos/people/80x80/1"
+                alt="Cliente"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <h4 class="font-bold">Ana Paula</h4>
+                <div class="flex text-yellow-400">
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              "Meu sofá estava imundo após anos de uso. O Grupo Spot Clean fez
+              um trabalho incrível, parece novo! A impermeabilização também foi
+              essencial com crianças pequenas em casa."
+            </p>
+          </div>
+          <!-- Depoimento 2 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="flex items-center mb-4">
+              <img
+                src="http://static.photos/people/80x80/2"
+                alt="Cliente"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <h4 class="font-bold">Carlos Eduardo</h4>
+                <div class="flex text-yellow-400">
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              "Contratei para limpar os estofados do meu escritório e fiquei
+              impressionado com a qualidade. Profissionais pontuais, educados e
+              o resultado foi além do esperado."
+            </p>
+          </div>
+          <!-- Depoimento 3 -->
+          <div
+            class="bg-white p-6 rounded-lg shadow-md"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="flex items-center mb-4">
+              <img
+                src="http://static.photos/people/80x80/3"
+                alt="Cliente"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <h4 class="font-bold">Mariana Silva</h4>
+                <div class="flex text-yellow-400">
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              "Como síndica, contratei o Grupo Spot Clean para os serviços de
+              limpeza e gestão do condomínio. A diferença foi notável desde o
+              primeiro dia. Recomendo a todos!"
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Final -->
+    <section id="contato" class="py-16 bg-blue-600 text-white">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto text-center mb-12" data-aos="fade-up">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Pronto para Transformar Seus Estofados?
+          </h2>
+          <p class="text-xl mb-8">
+            Solicite agora mesmo um orçamento gratuito e sem compromisso.
+          </p>
+        </div>
+        <div
+          class="max-w-2xl mx-auto bg-white rounded-lg shadow-xl overflow-hidden"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="md:flex">
+            <div class="md:w-1/2 p-8">
+              <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                Entre em Contato
+              </h3>
+              <form id="contact-form">
+                <div class="mb-4">
+                  <input
+                    id="nome"
+                    type="text"
+                    placeholder="Seu Nome"
+                    class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-700"
+                  />
+                </div>
+                <div class="mb-4">
+                  <input
+                    id="telefone"
+                    type="tel"
+                    placeholder="Telefone"
+                    class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-700"
+                  />
+                </div>
+                <div class="mb-4">
+                  <input
+                    id="email"
+                    type="email"
+                    placeholder="E-mail"
+                    class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-700"
+                  />
+                </div>
+                <div class="mb-4">
+                  <textarea
+                    id="mensagem"
+                    placeholder="Mensagem"
+                    rows="3"
+                    class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-700"
+                  ></textarea>
+                </div>
+                <button
+                  type="button"
+                  onclick="enviarWhatsApp()"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg transition-colors"
+                >
+                  Enviar via WhatsApp
+                </button>
+              </form>
+            </div>
+            <div class="md:w-1/2 bg-blue-700 p-8 text-white">
+              <h3 class="text-2xl font-bold mb-4">Informações</h3>
+              <div class="mb-6">
+                <h4 class="font-bold mb-2 flex items-center">
+                  <i data-feather="phone" class="mr-2 w-5 h-5"></i> Telefone
+                </h4>
+                <p class="text-blue-100">(51) 98439-1567</p>
+              </div>
+              <div class="mb-6">
+                <h4 class="font-bold mb-2 flex items-center">
+                  <i data-feather="mail" class="mr-2 w-5 h-5"></i> E-mail
+                </h4>
+                <p class="text-blue-100">spotclean@hotmail.com.br</p>
+              </div>
+              <div class="mb-6">
+                <h4 class="font-bold mb-2 flex items-center">
+                  <i data-feather="map-pin" class="mr-2 w-5 h-5"></i> Área de
+                  Atendimento
+                </h4>
+                <p class="text-blue-100">
+                  Porto Alegre, Região Metropolitana e Litoral Norte
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold mb-2">Redes Sociais</h4>
+                <div class="flex space-x-4">
+                  <a
+                    href="https://instagram.com/grupospotclean"
+                    class="bg-blue-600 hover:bg-blue-800 w-10 h-10 rounded-full flex items-center justify-center"
+                  >
+                    <i data-feather="instagram" class="w-5 h-5"></i>
+                  </a>
+                  <a
+                    href="https://wa.me/5551984391567"
+                    class="bg-green-500 hover:bg-green-600 w-10 h-10 rounded-full flex items-center justify-center"
+                  >
+                    <i data-feather="message-circle" class="w-5 h-5"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <img src="img/logo.jpg" alt="Grupo Spot Clean" class="h-12 mb-4" />
+            <p class="text-gray-400">
+              Especialistas em limpeza e impermeabilização de estofados desde
+              2013.
+            </p>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-4">Serviços</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white"
+                  >Limpeza de Estofados</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white"
+                  >Impermeabilização</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white"
+                  >Gestão de Condomínio</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white"
+                  >Portaria e Zeladoria</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-white"
+                  >Limpeza Geral</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-4">Links Úteis</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="#home" class="text-gray-400 hover:text-white"
+                  >Início</a
+                >
+              </li>
+              <li>
+                <a href="#beneficios" class="text-gray-400 hover:text-white"
+                  >Benefícios</a
+                >
+              </li>
+              <li>
+                <a href="#servicos" class="text-gray-400 hover:text-white"
+                  >Serviços</a
+                >
+              </li>
+              <li>
+                <a href="#depoimentos" class="text-gray-400 hover:text-white"
+                  >Depoimentos</a
+                >
+              </li>
+              <li>
+                <a href="#contato" class="text-gray-400 hover:text-white"
+                  >Contato</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-4">Contato</h4>
+            <ul class="space-y-2">
+              <li class="flex items-center">
+                <i data-feather="phone" class="mr-2 w-4 h-4"></i> (51)
+                98439-1567
+              </li>
+              <li class="flex items-center">
+                <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+                spotclean@hotmail.com.br
+              </li>
+              <li class="flex items-center">
+                <i data-feather="map-pin" class="mr-2 w-4 h-4"></i> Porto
+                Alegre/RS
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 2025 Grupo Spot Clean. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Inicializa AOS
+      AOS.init({
+        duration: 800,
+        easing: "ease-in-out",
+        once: true,
+      });
+
+      // Menu mobile
+      document
+        .getElementById("mobile-menu-button")
+        .addEventListener("click", function () {
+          const menu = document.getElementById("mobile-menu");
+          menu.classList.toggle("hidden");
+        });
+
+      // Navegação suave
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth",
+          });
+          // Fecha menu mobile se aberto
+          document.getElementById("mobile-menu").classList.add("hidden");
+        });
+      });
+
+      // Before/After Slider
+      document.addEventListener("DOMContentLoaded", function () {
+        const sliders = document.querySelectorAll(".before-after-slider");
+
+        sliders.forEach((slider) => {
+          const handle = slider.querySelector(".before-after-handle");
+          const beforeImage = slider.querySelectorAll(".before-after-image")[1];
+          let isDragging = false;
+
+          handle.addEventListener("mousedown", function (e) {
+            isDragging = true;
+            document.addEventListener("mousemove", moveHandle);
+            document.addEventListener("mouseup", stopDrag);
+          });
+
+          handle.addEventListener("touchstart", function (e) {
+            isDragging = true;
+            document.addEventListener("touchmove", moveHandle);
+            document.addEventListener("touchend", stopDrag);
+          });
+
+          function moveHandle(e) {
+            if (!isDragging) return;
+
+            let clientX;
+            if (e.type === "mousemove") {
+              clientX = e.clientX;
+            } else if (e.type === "touchmove") {
+              clientX = e.touches[0].clientX;
+            }
+
+            const sliderRect = slider.getBoundingClientRect();
+            let position = (clientX - sliderRect.left) / sliderRect.width;
+
+            position = Math.max(0, Math.min(1, position));
+
+            beforeImage.style.width = position * 100 + "%";
+            handle.style.left = position * 100 + "%";
+          }
+
+          function stopDrag() {
+            isDragging = false;
+            document.removeEventListener("mousemove", moveHandle);
+            document.removeEventListener("touchmove", moveHandle);
+          }
+        });
+      });
+
+      // Form submission
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert(
+            "Mensagem enviada com sucesso! Entraremos em contato em breve."
+          );
+          this.reset();
+        });
+
+      // Feather Icons
+      feather.replace();
+
+      function enviarWhatsApp() {
+        const nome = document.getElementById("nome").value;
+        const telefone = document.getElementById("telefone").value;
+        const email = document.getElementById("email").value;
+        const mensagem = document.getElementById("mensagem").value;
+
+        const texto = `Olá! Meu nome é ${nome}. Telefone: ${telefone} E-mail: ${email} Mensagem:${mensagem}`;
+
+        const url = `https://wa.me/5551984391567?text=${encodeURIComponent(
+          texto
+        )}`;
+        window.open(url, "_blank");
+      }
+    </script>
+  </body>
+</html>
